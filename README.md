@@ -78,7 +78,3 @@ O site não hospeda materiais de terceiros nem busca resultados automaticamente:
 ## Música de fundo
 
 *Gymnopédie nº 1*, de Erik Satie, em arranjo e interpretação de Kevin MacLeod (Incompetech). A gravação foi incluída sem edição. [Fonte da gravação](https://commons.wikimedia.org/wiki/File:Gymnopedie_No._1_%28ISRC_USUAN1100787%29.mp3) · [Licença CC BY 3.0](https://creativecommons.org/licenses/by/3.0/)
-
-## Apoio ao desenvolvimento
-
-O projeto contou com apoio de ferramentas de inteligência artificial na elaboração e na revisão do código.
