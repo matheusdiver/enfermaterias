@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta
+        name="description"
+        content="Portal acadêmico de fontes de estudo para estudantes de Enfermagem."
+    >
+    <title>Pesquisar | EnfermaTérias</title>
+    <link rel="icon" href="assets/logo.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/script.js" defer></script>
+</head>
+
+<body>
+    <a class="pular" href="#conteudo">Pular para o conteúdo</a>
+
+    <header class="cabecalho">
+        <div class="container barra">
+            <a class="marca" href="index.html">
+                <img src="assets/logo.svg" alt="" width="35" height="35">
+                EnfermaTérias
+            </a>
+
+            <nav aria-label="Navegação principal">
+                <a href="index.html">Início</a>
+                <a href="acervos.html">Acervos</a>
+                <a href="pesquisa.html" aria-current="page">Pesquisar</a>
+            </nav>
+
+            <button
+                class="controle-musica"
+                id="controle-musica"
+                type="button"
+                aria-label="Música de fundo"
+                aria-pressed="false"
+                title="Tocar música"
+                hidden
+            >
+                <img src="assets/toca-discos.svg" alt="" width="30" height="30">
+                <span class="barras-musica" aria-hidden="true"></span>
+            </button>
+            <audio id="musica" src="assets/gymnopedie-1.mp3" preload="none" loop></audio>
+        </div>
+    </header>
+
+    <main id="conteudo">
+        <section class="faixa">
+            <div class="container">
+                <h1>Pesquisar um assunto</h1>
+                <p>Encontre conteúdos relacionados à Enfermagem em ferramentas de busca externas.</p>
+            </div>
+        </section>
+
+        <section class="container secao area-pesquisa">
+            <div class="painel">
+                <h2>O que você quer estudar?</h2>
+
+                <form id="form-pesquisa" action="https://www.google.com/search" method="get">
+                    <div class="campo">
+                        <label for="assunto">Assunto</label>
+                        <input
+                            id="assunto"
+                            name="q"
+                            type="search"
+                            placeholder="Ex.: anatomia, biossegurança"
+                            maxlength="150"
+                            required
+                        >
+                    </div>
+
+                    <div class="campo">
+                        <label for="plataforma">Onde pesquisar</label>
+                        <select id="plataforma">
+                            <option value="google">Google — busca geral</option>
+                            <option value="academico">Google Acadêmico — artigos</option>
+                            <option value="youtube">YouTube — videoaulas</option>
+                            <option value="oficial">Google — fontes institucionais</option>
+                        </select>
+                    </div>
+
+                    <button class="botao" type="submit">Pesquisar</button>
+                    <p class="descricao">Você será direcionado à plataforma escolhida, nesta mesma aba.</p>
+                </form>
+
+                <div class="sugestoes">
+                    <p>Temas sugeridos:</p>
+                    <button type="button" data-assunto="Anatomia">Anatomia</button>
+                    <button type="button" data-assunto="Biossegurança">Biossegurança</button>
+                    <button type="button" data-assunto="Saúde coletiva">Saúde coletiva</button>
+                    <button type="button" data-assunto="Fundamentos de enfermagem">
+                        Fundamentos de Enfermagem
+                    </button>
+                </div>
+
+                <noscript>
+                    <p>
+                        A busca geral do Google continua disponível.
+                        Ative o JavaScript para escolher outras plataformas.
+                    </p>
+                </noscript>
+            </div>
+
+            <aside class="dicas">
+                <h2>Antes de usar um material</h2>
+                <ul>
+                    <li>Confira quem produziu o conteúdo e a instituição responsável.</li>
+                    <li>Observe a data de publicação e dê preferência a fontes atualizadas.</li>
+                    <li>Compare informações com referências indicadas pelos professores.</li>
+                </ul>
+                <a href="acervos.html">Explorar acervos →</a>
+            </aside>
+        </section>
+    </main>
+
+    <footer class="rodape">
+        <div class="container">
+            <strong>EnfermaTérias</strong>
+            <p>Projeto acadêmico de WebCoding · 2026</p>
+        </div>
+    </footer>
+</body>
+</html>

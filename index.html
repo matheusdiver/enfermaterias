@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta
+        name="description"
+        content="Portal acadêmico de fontes de estudo para estudantes de Enfermagem."
+    >
+    <title>Início | EnfermaTérias</title>
+    <link rel="icon" href="assets/logo.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/script.js" defer></script>
+</head>
+
+<body>
+    <a class="pular" href="#conteudo">Pular para o conteúdo</a>
+
+    <header class="cabecalho">
+        <div class="container barra">
+            <a class="marca" href="index.html">
+                <img src="assets/logo.svg" alt="" width="35" height="35">
+                EnfermaTérias
+            </a>
+
+            <nav aria-label="Navegação principal">
+                <a href="index.html" aria-current="page">Início</a>
+                <a href="acervos.html">Acervos</a>
+                <a href="pesquisa.html">Pesquisar</a>
+            </nav>
+
+            <button
+                class="controle-musica"
+                id="controle-musica"
+                type="button"
+                aria-label="Música de fundo"
+                aria-pressed="false"
+                title="Tocar música"
+                hidden
+            >
+                <img src="assets/toca-discos.svg" alt="" width="30" height="30">
+                <span class="barras-musica" aria-hidden="true"></span>
+            </button>
+            <audio id="musica" src="assets/gymnopedie-1.mp3" preload="none" loop></audio>
+        </div>
+    </header>
+
+    <main id="conteudo">
+        <section class="apresentacao" aria-label="Apresentação do portal">
+            <div class="container destaque">
+                <div class="cartoes-apresentacao" id="cartoes-apresentacao">
+                    <div data-cartao-apresentacao>
+                        <p class="identificacao">PORTAL DE ESTUDOS EM ENFERMAGEM</p>
+                        <h1>Estude enfermagem e encontre matérias de estudo de forma organizada!</h1>
+                        <p class="introducao">
+                            Encontre bibliotecas, cursos, artigos e videoaulas em um só lugar.
+                            O EnfermaTérias reúne caminhos para fontes de estudo na internet.
+                        </p>
+
+                        <div class="acoes">
+                            <a class="botao" href="acervos.html">Explorar acervos</a>
+                            <a class="botao secundario" href="pesquisa.html">Pesquisar um assunto</a>
+                        </div>
+                    </div>
+
+                    <div data-cartao-apresentacao>
+                        <h2>Por que o EnfermaTérias?</h2>
+                        <p class="introducao">
+                            Materiais de estudo muitas vezes estão espalhados por diferentes sites.
+                            Nosso objetivo é reduzir o tempo de procura e facilitar o acesso a
+                            conteúdos úteis para a turma de Enfermagem.
+                        </p>
+                        <p class="introducao">
+                            Não hospedamos apostilas ou aulas.
+                            Cada link leva diretamente à plataforma responsável pelo conteúdo.
+                        </p>
+                    </div>
+                </div>
+
+                <img
+                    class="ilustracao"
+                    src="assets/estudo.svg"
+                    alt="Lupa e estetoscópio"
+                    width="340"
+                    height="260"
+                >
+            </div>
+
+            <div class="container controles-apresentacao" id="controles-apresentacao" hidden>
+                <button
+                    class="seta-apresentacao"
+                    id="cartao-anterior"
+                    type="button"
+                    aria-label="Cartão anterior"
+                    aria-controls="cartoes-apresentacao"
+                >
+                    ←
+                </button>
+
+                <button
+                    class="seta-apresentacao"
+                    id="proximo-cartao"
+                    type="button"
+                    aria-label="Próximo cartão"
+                    aria-controls="cartoes-apresentacao"
+                >
+                    →
+                </button>
+
+                <span class="sr-only" id="cartao-atual" role="status"></span>
+            </div>
+        </section>
+
+        <section class="container secao">
+            <h2>O que você procura?</h2>
+            <p class="descricao">Escolha o tipo de conteúdo que deseja consultar.</p>
+
+            <div class="grade categorias">
+                <article class="cartao">
+                    <span class="etiqueta">01</span>
+                    <h3>Bibliotecas e manuais</h3>
+                    <p>Consulte publicações, guias e manuais de instituições de saúde.</p>
+                    <a href="acervos.html?tipo=manuais">Ver fontes de leitura <span aria-hidden="true">→</span></a>
+                </article>
+
+                <article class="cartao">
+                    <span class="etiqueta">02</span>
+                    <h3>Cursos online</h3>
+                    <p>Conheça plataformas com cursos gratuitos para complementar seus estudos.</p>
+                    <a href="acervos.html?tipo=cursos">Ver plataformas de cursos <span aria-hidden="true">→</span></a>
+                </article>
+
+                <article class="cartao">
+                    <span class="etiqueta">03</span>
+                    <h3>Artigos e videoaulas</h3>
+                    <p>Pesquise um tema de Enfermagem em plataformas externas.</p>
+                    <a href="pesquisa.html">Pesquisar na internet <span aria-hidden="true">→</span></a>
+                </article>
+            </div>
+        </section>
+    </main>
+
+    <footer class="rodape">
+        <div class="container">
+            <strong>EnfermaTérias</strong>
+            <p>Projeto acadêmico de WebCoding · 2026</p>
+        </div>
+    </footer>
+</body>
+</html>
