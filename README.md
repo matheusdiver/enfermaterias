@@ -21,6 +21,7 @@ O EnfermaTérias foi criado como projeto da disciplina de WebCoding do curso de 
 | Jônatas de Almeida Santana | 01943745 |
 | Ebert Tavares Sátiro dos Santos | 01881484 |
 | Nathanael Henrique Nascimento dos Santos | 01901598 |
+| Kaio Matheus Marques Lucena | 01909182 |
 
 ## Funcionalidades
 
